@@ -11,8 +11,8 @@ force-key-authentication = true
 forced-hosts = {}
 
 [servers]
-NEVERUSE = "127.0.0.1:65535"   # this is a dummy server since velocity is strict and requires a non-empty server list; the actual server entries should be registered by Kuvel at runtime!!!
-try = ["NEVERUSE"]
+lobby = "127.0.0.1:65535"   # this is a dummy server since velocity is strict and requires a non-empty server list; the actual server entries should be registered by Kuvel at runtime!!!
+try = ["lobby"]
 
 [advanced]
 	#Allows players transferred from other hosts via the
